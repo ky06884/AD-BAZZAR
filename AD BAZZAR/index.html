@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdBazzar - Advertising Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">AdBazzar</span>
+                </a>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search ads, brands, categories...">
+                </div>
+            </div>
+            <div class="nav-right">
+                <button class="btn btn-outline" id="becomeAdvertiserBtn">
+                    <i class="fas fa-bullhorn"></i>
+                    Become an Advertiser
+                </button>
+                <button class="btn btn-primary" id="signInBtn">
+                    <i class="fas fa-user"></i>
+                    Sign In
+                </button>
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- User Type Toggle Section -->
+    <section class="user-toggle-section">
+        <div class="toggle-container">
+            <span class="toggle-label">I want to:</span>
+            <div class="user-type-toggle" id="userTypeToggle">
+                <button class="toggle-btn active" data-type="influencer">
+                    <i class="fas fa-star"></i>
+                    Find Ads to Promote
+                </button>
+                <button class="toggle-btn" data-type="advertiser">
+                    <i class="fas fa-bullhorn"></i>
+                    Sell My Ads
+                </button>
+                <div class="toggle-slider"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="grid-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Connect with <span class="highlight">Top Influencers</span><br>
+                    to Promote Your Brand
+                </h1>
+                <p class="hero-subtitle" id="heroSubtitle">
+                    Discover premium advertising opportunities from top brands. Promote on your social media and earn while building your audience.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg" id="heroCTA">
+                        <i class="fas fa-compass"></i>
+                        Explore Ads
+                    </button>
+                    <button class="btn btn-outline btn-lg" id="heroSecondaryCTA">
+                        <i class="fas fa-play"></i>
+                        Watch Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Active Ads</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Influencers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">$2M+</span>
+                        <span class="stat-label">Paid to Creators</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="float-card card-1">
+                        <div class="card-icon"><i class="fab fa-instagram"></i></div>
+                        <span>Instagram</span>
+                    </div>
+                    <div class="float-card card-2">
+                        <div class="card-icon"><i class="fab fa-youtube"></i></div>
+                        <span>YouTube</span>
+                    </div>
+                    <div class="float-card card-3">
+                        <div class="card-icon"><i class="fab fa-tiktok"></i></div>
+                        <span>TikTok</span>
+                    </div>
+                    <div class="float-card card-4">
+                        <div class="card-icon"><i class="fab fa-twitter"></i></div>
+                        <span>Twitter</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Browse by Category</h2>
+                <p class="section-subtitle">Find the perfect ad opportunities in your niche</p>
+            </div>
+            <div class="categories-grid" id="categoriesGrid">
+                <button class="category-chip active" data-category="all">
+                    <i class="fas fa-th-large"></i>
+                    <span>All</span>
+                </button>
+                <button class="category-chip" data-category="tech">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Tech</span>
+                </button>
+                <button class="category-chip" data-category="fashion">
+                    <i class="fas fa-tshirt"></i>
+                    <span>Fashion</span>
+                </button>
+                <button class="category-chip" data-category="food">
+                    <i class="fas fa-utensils"></i>
+                    <span>Food</span>
+                </button>
+                <button class="category-chip" data-category="fitness">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>Fitness</span>
+                </button>
+                <button class="category-chip" data-category="travel">
+                    <i class="fas fa-plane"></i>
+                    <span>Travel</span>
+                </button>
+                <button class="category-chip" data-category="gaming">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Gaming</span>
+                </button>
+                <button class="category-chip" data-category="beauty">
+                    <i class="fas fa-spa"></i>
+                    <span>Beauty</span>
+                </button>
+                <button class="category-chip" data-category="business">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Business</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Filter -->
+    <section class="platform-filter-section">
+        <div class="section-container">
+            <div class="platform-filters">
+                <span class="filter-label"><i class="fab fa-slack"></i> Filter by Platform:</span>
+                <div class="platform-chips">
+                    <button class="platform-chip active" data-platform="all">
+                        <i class="fas fa-globe"></i> All
+                    </button>
+                    <button class="platform-chip" data-platform="instagram">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </button>
+                    <button class="platform-chip" data-platform="youtube">
+                        <i class="fab fa-youtube"></i> YouTube
+                    </button>
+                    <button class="platform-chip" data-platform="tiktok">
+                        <i class="fab fa-tiktok"></i> TikTok
+                    </button>
+                    <button class="platform-chip" data-platform="twitter">
+                        <i class="fab fa-twitter"></i> Twitter
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Ads Section -->
+    <section class="ads-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Advertising Opportunities</h2>
+                <p class="section-subtitle">Premium brand campaigns looking for creators like you</p>
+            </div>
+            <div class="ads-grid" id="adsGrid">
+                <!-- Ads will be dynamically inserted here -->
+            </div>
+            <div class="load-more-container">
+                <button class="btn btn-outline" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i>
+                    Load More Ads
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Simple steps to start promoting and earning</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="step-title">Discover Ads</h3>
+                    <p class="step-desc">Browse through thousands of advertising campaigns from top brands in your niche</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-hand-pointer"></i>
+                    </div>
+                    <h3 class="step-title">Choose & Purchase</h3>
+                    <p class="step-desc">Select the ads that match your audience, review requirements, and purchase the slot</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3 class="step-title">Create & Promote</h3>
+                    <p class="step-desc">Create engaging content following brand guidelines and publish on your social media</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3 class="step-title">Get Paid</h3>
+                    <p class="step-desc">Receive payment directly to your account after content approval by the advertiser</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">What Creators Say</h2>
+                <p class="section-subtitle">Join thousands of influencers growing their income</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Creator" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4>Sarah Johnson</h4>
+                            <span><i class="fab fa-instagram"></i> 250K Followers</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"AdBazzar transformed my influencer career! I found amazing brand deals that perfectly match my audience. The platform is so easy to use!"</p>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Creator" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4>Mike Chen</h4>
+                            <span><i class="fab fa-youtube"></i> 500K Subscribers</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"As a YouTuber, finding legitimate sponsorships used to be hard. AdBazzar made it simple - I've earned over $10K in just 3 months!"</p>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Creator" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4>Emma Davis</h4>
+                            <span><i class="fab fa-tiktok"></i> 1M+ Followers</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"The variety of campaigns on AdBazzar is incredible! I can pick ads that actually fit my content style. My engagement has skyrocketed!"</p>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Start Earning?</h2>
+                <p class="cta-text">Join AdBazzar today and discover premium advertising opportunities from top brands worldwide</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fas fa-user-plus"></i>
+                        Create Free Account
+                    </button>
+                    <button class="btn btn-outline btn-lg">
+                        <i class="fas fa-store"></i>
+                        List Your Ad
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">AdBazzar</span>
+                    </a>
+                    <p class="footer-desc">The premier marketplace connecting brands with influencers for authentic advertising campaigns.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>For Advertisers</h4>
+                    <ul>
+                        <li><a href="#">Post an Ad</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">Brand Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>For Influencers</h4>
+                    <ul>
+                        <li><a href="#">Find Ads</a></li>
+                        <li><a href="#">Earnings</a></li>
+                        <li><a href="#">Creator Program</a></li>
+                        <li><a href="#">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Get the latest ads and tips delivered to your inbox</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AdBazzar. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ad Detail Modal -->
+    <div class="modal" id="adModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-content" id="modalContent">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div class="modal" id="authModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container auth-modal">
+            <button class="modal-close" id="authModalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="auth-content">
+                <div class="auth-header">
+                    <h2>Welcome to AdBazzar</h2>
+                    <p>Join thousands of influencers earning with brand deals</p>
+                </div>
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="signin">Sign In</button>
+                    <button class="auth-tab" data-tab="signup">Sign Up</button>
+                </div>
+                <form class="auth-form" id="authForm">
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> Email</label>
+                        <input type="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-lock"></i> Password</label>
+                        <input type="password" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-group user-type-select">
+                        <label>I am a:</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="userType" value="influencer" checked>
+                                <span class="radio-custom"></span>
+                                <i class="fas fa-star"></i> Influencer
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="userType" value="advertiser">
+                                <span class="radio-custom"></span>
+                                <i class="fas fa-bullhorn"></i> Advertiser
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Continue
+                    </button>
+                </form>
+                <div class="auth-divider">
+                    <span>or continue with</span>
+                </div>
+                <div class="social-auth">
+                    <button class="social-btn google">
+                        <i class="fab fa-google"></i> Google
+                    </button>
+                    <button class="social-btn facebook">
+                        <i class="fab fa-facebook-f"></i> Facebook
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

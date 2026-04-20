@@ -1,0 +1,537 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "name": "AdBazzar Database",
+    "created": "2024-01-01",
+    "lastUpdated": "2024-01-15"
+  },
+  "users": [
+    {
+      "id": 1,
+      "email": "john.influencer@gmail.com",
+      "password": "hashed_password",
+      "name": "John Doe",
+      "type": "influencer",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop",
+      "socialLinks": {
+        "instagram": "johndoe_insta",
+        "youtube": "JohnDoeOfficial",
+        "tiktok": "johndoe_tiktok",
+        "twitter": "johndoe_twitter"
+      },
+      "followers": {
+        "instagram": 250000,
+        "youtube": 500000,
+        "tiktok": 1000000,
+        "twitter": 75000
+      },
+      "engagementRate": 4.5,
+      "niche": ["Lifestyle", "Fashion", "Travel"],
+      "location": "New York, USA",
+      "joinedDate": "2023-06-15",
+      "verified": true,
+      "rating": 4.8,
+      "completedCampaigns": 45,
+      "totalEarnings": 15750,
+      "wallet": {
+        "balance": 3250.00,
+        "pending": 850.00,
+        "withdrawn": 11650.00
+      },
+      "bankAccount": {
+        "bankName": "Chase Bank",
+        "accountNumber": "****4567",
+        "routingNumber": "****8901"
+      }
+    },
+    {
+      "id": 2,
+      "email": "sarah.creator@gmail.com",
+      "password": "hashed_password",
+      "name": "Sarah Johnson",
+      "type": "influencer",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
+      "socialLinks": {
+        "instagram": "sarahj_style",
+        "youtube": "SarahJCreates",
+        "tiktok": "sarahj_vibes"
+      },
+      "followers": {
+        "instagram": 180000,
+        "youtube": 320000,
+        "tiktok": 450000
+      },
+      "engagementRate": 5.2,
+      "niche": ["Beauty", "Fashion", "Lifestyle"],
+      "location": "Los Angeles, USA",
+      "joinedDate": "2023-03-20",
+      "verified": true,
+      "rating": 4.9,
+      "completedCampaigns": 62,
+      "totalEarnings": 24500,
+      "wallet": {
+        "balance": 5800.00,
+        "pending": 1200.00,
+        "withdrawn": 17500.00
+      }
+    },
+    {
+      "id": 3,
+      "email": "mike.tech@gmail.com",
+      "password": "hashed_password",
+      "name": "Mike Chen",
+      "type": "influencer",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
+      "socialLinks": {
+        "instagram": "mikechentech",
+        "youtube": "MikeTechReviews",
+        "twitter": "mikechen_tech"
+      },
+      "followers": {
+        "instagram": 95000,
+        "youtube": 850000,
+        "twitter": 120000
+      },
+      "engagementRate": 6.1,
+      "niche": ["Tech", "Gaming", "Reviews"],
+      "location": "San Francisco, USA",
+      "joinedDate": "2022-11-10",
+      "verified": true,
+      "rating": 4.7,
+      "completedCampaigns": 38,
+      "totalEarnings": 42000,
+      "wallet": {
+        "balance": 9500.00,
+        "pending": 2500.00,
+        "withdrawn": 30000.00
+      }
+    },
+    {
+      "id": 4,
+      "email": "brand@fittech.com",
+      "password": "hashed_password",
+      "name": "FitTech Pro",
+      "type": "advertiser",
+      "company": "FitTech Pro Inc.",
+      "avatar": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=150&h=150&fit=crop",
+      "industry": "Technology",
+      "website": "https://fittechpro.com",
+      "location": "San Jose, USA",
+      "joinedDate": "2023-01-05",
+      "verified": true,
+      "rating": 4.6,
+      "activeCampaigns": 3,
+      "totalSpent": 85000,
+      "wallet": {
+        "balance": 45000.00
+      }
+    },
+    {
+      "id": 5,
+      "email": "marketing@stylevogue.com",
+      "password": "hashed_password",
+      "name": "StyleVogue",
+      "type": "advertiser",
+      "company": "StyleVogue Fashion",
+      "avatar": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=150&h=150&fit=crop",
+      "industry": "Fashion",
+      "website": "https://stylevogue.com",
+      "location": "Milan, Italy",
+      "joinedDate": "2023-02-18",
+      "verified": true,
+      "rating": 4.8,
+      "activeCampaigns": 5,
+      "totalSpent": 120000,
+      "wallet": {
+        "balance": 75000.00
+      }
+    }
+  ],
+  "advertisements": [
+    {
+      "id": 1,
+      "title": "Promote Our Revolutionary Smart Fitness Watch",
+      "brand": "FitTech Pro",
+      "brandId": 4,
+      "category": "fitness",
+      "platforms": ["instagram", "youtube", "tiktok"],
+      "budget": 500,
+      "reach": "50K-100K",
+      "engagement": "3-5%",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400&fit=crop",
+      "description": "We're looking for fitness influencers to promote our latest smart fitness watch with heart rate monitoring, GPS tracking, and 7-day battery life.",
+      "requirements": [
+        "Minimum 10K followers on selected platform",
+        "Fitness or health-related content",
+        "Authentic review style content",
+        "1 Instagram story + 1 post OR 1 YouTube integration"
+      ],
+      "deliverables": "1 Reel + 2 Stories OR 60-second YouTube integration",
+      "duration": "7 days",
+      "status": "active",
+      "createdAt": "2024-01-10",
+      "applicants": 24,
+      "selected": 8,
+      "completed": 5
+    },
+    {
+      "id": 2,
+      "title": "Summer Collection Fashion Campaign - 50% Commission",
+      "brand": "StyleVogue",
+      "brandId": 5,
+      "category": "fashion",
+      "platforms": ["instagram", "tiktok"],
+      "budget": 350,
+      "reach": "25K-50K",
+      "engagement": "2-4%",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=400&fit=crop",
+      "description": "Join our summer fashion campaign! Promote our new collection of sustainable, eco-friendly clothing and earn generous commissions.",
+      "requirements": [
+        "Fashion or lifestyle content creator",
+        "Aesthetic feed with consistent theme",
+        "Active engagement with audience",
+        "Open to both male and female creators"
+      ],
+      "deliverables": "2 Instagram posts + 3 Stories",
+      "duration": "14 days",
+      "status": "active",
+      "createdAt": "2024-01-08",
+      "applicants": 45,
+      "selected": 12,
+      "completed": 8
+    },
+    {
+      "id": 3,
+      "title": "Tech Review: Latest Smartphone Launch Campaign",
+      "brand": "GadgetZone",
+      "brandId": 4,
+      "category": "tech",
+      "platforms": ["youtube", "twitter"],
+      "budget": 1200,
+      "reach": "100K-500K",
+      "engagement": "4-6%",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=400&fit=crop",
+      "description": "Be among the first to review our flagship smartphone! Looking for tech reviewers with established YouTube channels.",
+      "requirements": [
+        "Tech-focused YouTube channel with 50K+ subscribers",
+        "Previous smartphone/tech review experience",
+        "Professional video quality",
+        "Honest and detailed review content"
+      ],
+      "deliverables": "Dedicated 5-10 minute review video",
+      "duration": "21 days",
+      "status": "active",
+      "createdAt": "2024-01-12",
+      "applicants": 18,
+      "selected": 5,
+      "completed": 2
+    },
+    {
+      "id": 4,
+      "title": "Authentic Restaurant Review & Promotion",
+      "brand": "TasteBuds Kitchen",
+      "brandId": 4,
+      "category": "food",
+      "platforms": ["instagram", "youtube", "tiktok"],
+      "budget": 275,
+      "reach": "20K-75K",
+      "engagement": "3-6%",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&h=400&fit=crop",
+      "description": "Visit our restaurant and create mouth-watering content! Perfect opportunity for food bloggers and culinary content creators.",
+      "requirements": [
+        "Food review or vlog content",
+        "Good photography/videography skills",
+        "Local audience in our city",
+        "Authentic, honest reviews preferred"
+      ],
+      "deliverables": "1 detailed post + 2 stories OR short video",
+      "duration": "10 days",
+      "status": "active",
+      "createdAt": "2024-01-05",
+      "applicants": 32,
+      "selected": 10,
+      "completed": 6
+    },
+    {
+      "id": 5,
+      "title": "Luxury Travel Resort Influencer Program",
+      "brand": "Paradise Escapes",
+      "brandId": 4,
+      "category": "travel",
+      "platforms": ["instagram", "youtube"],
+      "budget": 2500,
+      "reach": "100K-1M",
+      "engagement": "5-8%",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&h=400&fit=crop",
+      "description": "Experience our 5-star luxury resort in Bali! All-expenses-paid stay in exchange for premium content creation.",
+      "requirements": [
+        "Travel influencer with 50K+ followers",
+        "Professional content quality",
+        "Luxury lifestyle niche",
+        "Previous resort/hotel collaborations"
+      ],
+      "deliverables": "2 Instagram posts + 1 YouTube vlog",
+      "duration": "30 days",
+      "status": "active",
+      "createdAt": "2024-01-14",
+      "applicants": 56,
+      "selected": 3,
+      "completed": 1
+    },
+    {
+      "id": 6,
+      "title": "Pro Gaming Headset Promotion",
+      "brand": "GameSound Pro",
+      "brandId": 4,
+      "category": "gaming",
+      "platforms": ["youtube", "tiktok", "twitter"],
+      "budget": 450,
+      "reach": "30K-100K",
+      "engagement": "3-5%",
+      "image": "https://images.unsplash.com/photo-1593649465322-204f7b0d10b8?w=600&h=400&fit=crop",
+      "description": "Promote our premium gaming headset with surround sound! Perfect for gaming content creators and streamers.",
+      "requirements": [
+        "Gaming content creator",
+        "Stream or create gaming videos",
+        "PC or Console gaming focus",
+        "Engaged community of gamers"
+      ],
+      "deliverables": "1 YouTube integration + 2 TikTok videos",
+      "duration": "14 days",
+      "status": "active",
+      "createdAt": "2024-01-11",
+      "applicants": 28,
+      "selected": 8,
+      "completed": 4
+    },
+    {
+      "id": 7,
+      "title": "Organic Skincare Product Campaign",
+      "brand": "PureGlow",
+      "brandId": 5,
+      "category": "beauty",
+      "platforms": ["instagram", "tiktok"],
+      "budget": 400,
+      "reach": "15K-50K",
+      "engagement": "4-7%",
+      "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600&h=400&fit=crop",
+      "description": "Natural, organic skincare line looking for beauty influencers! Share your skincare routine with our products.",
+      "requirements": [
+        "Beauty or skincare content",
+        "Clean, healthy aesthetic",
+        "Authentic product recommendations",
+        "Skincare routine content"
+      ],
+      "deliverables": "1 Instagram Reel + 2 Stories",
+      "duration": "7 days",
+      "status": "active",
+      "createdAt": "2024-01-13",
+      "applicants": 67,
+      "selected": 15,
+      "completed": 10
+    },
+    {
+      "id": 8,
+      "title": "Startup Business Coaching Program Promotion",
+      "brand": "BizGrowth Hub",
+      "brandId": 4,
+      "category": "business",
+      "platforms": ["linkedin", "twitter", "youtube"],
+      "budget": 800,
+      "reach": "50K-200K",
+      "engagement": "2-4%",
+      "image": "https://images.unsplash.com/photo-1553484771-371a605b060b?w=600&h=400&fit=crop",
+      "description": "Promote our business coaching program for aspiring entrepreneurs. Perfect for business and career influencers.",
+      "requirements": [
+        "Business or entrepreneurship content",
+        "Professional audience",
+        "Credible personal brand",
+        "LinkedIn or Twitter presence"
+      ],
+      "deliverables": "2 LinkedIn posts + 1 Twitter thread",
+      "duration": "21 days",
+      "status": "active",
+      "createdAt": "2024-01-09",
+      "applicants": 15,
+      "selected": 6,
+      "completed": 3
+    }
+  ],
+  "campaigns": [
+    {
+      "id": 1,
+      "adId": 1,
+      "influencerId": 1,
+      "status": "completed",
+      "paymentStatus": "paid",
+      "amount": 500,
+      "appliedDate": "2024-01-10",
+      "approvedDate": "2024-01-11",
+      "contentDueDate": "2024-01-14",
+      "submittedDate": "2024-01-13",
+      "approvedDateContent": "2024-01-15",
+      "paidDate": "2024-01-16",
+      "content": {
+        "postUrl": "https://instagram.com/p/example1",
+        "storyUrl": "https://instagram.com/stories/example1"
+      },
+      "performance": {
+        "views": 45000,
+        "likes": 3200,
+        "comments": 245,
+        "shares": 180,
+        "engagement": 4.2
+      }
+    },
+    {
+      "id": 2,
+      "adId": 2,
+      "influencerId": 2,
+      "status": "active",
+      "paymentStatus": "pending",
+      "amount": 350,
+      "appliedDate": "2024-01-12",
+      "approvedDate": "2024-01-13",
+      "contentDueDate": "2024-01-20",
+      "submittedDate": null,
+      "approvedDateContent": null,
+      "paidDate": null,
+      "content": null,
+      "performance": null
+    },
+    {
+      "id": 3,
+      "adId": 3,
+      "influencerId": 3,
+      "status": "pending",
+      "paymentStatus": "pending",
+      "amount": 1200,
+      "appliedDate": "2024-01-14",
+      "approvedDate": null,
+      "contentDueDate": null,
+      "submittedDate": null,
+      "approvedDateContent": null,
+      "paidDate": null,
+      "content": null,
+      "performance": null
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "tech", "icon": "fa-laptop-code", "count": 156 },
+    { "id": 2, "name": "fashion", "icon": "fa-tshirt", "count": 234 },
+    { "id": 3, "name": "food", "icon": "fa-utensils", "count": 189 },
+    { "id": 4, "name": "fitness", "icon": "fa-dumbbell", "count": 167 },
+    { "id": 5, "name": "travel", "icon": "fa-plane", "count": 145 },
+    { "id": 6, "name": "gaming", "icon": "fa-gamepad", "count": 198 },
+    { "id": 7, "name": "beauty", "icon": "fa-spa", "count": 212 },
+    { "id": 8, "name": "business", "icon": "fa-briefcase", "count": 98 }
+  ],
+  "platforms": [
+    { "id": 1, "name": "instagram", "icon": "fab fa-instagram", "color": "#E1306C" },
+    { "id": 2, "name": "youtube", "icon": "fab fa-youtube", "color": "#FF0000" },
+    { "id": 3, "name": "tiktok", "icon": "fab fa-tiktok", "color": "#000000" },
+    { "id": 4, "name": "twitter", "icon": "fab fa-twitter", "color": "#1DA1F2" },
+    { "id": 5, "name": "linkedin", "icon": "fab fa-linkedin-in", "color": "#0077B5" }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "earning",
+      "amount": 500,
+      "campaignId": 1,
+      "adTitle": "Promote Our Revolutionary Smart Fitness Watch",
+      "status": "completed",
+      "date": "2024-01-16"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "type": "withdrawal",
+      "amount": 1000,
+      "status": "completed",
+      "date": "2024-01-14"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "type": "earning",
+      "amount": 350,
+      "campaignId": 2,
+      "adTitle": "Summer Collection Fashion Campaign",
+      "status": "pending",
+      "date": "2024-01-13"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "campaign",
+      "title": "New Campaign Match",
+      "message": "A new fitness campaign matches your profile!",
+      "read": false,
+      "date": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "type": "payment",
+      "title": "Payment Received",
+      "message": "You received $500 for FitTech Pro campaign",
+      "read": true,
+      "date": "2024-01-16"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "type": "approval",
+      "title": "Content Approved",
+      "message": "Your content for FitTech Pro has been approved!",
+      "read": true,
+      "date": "2024-01-15"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "campaignId": 1,
+      "fromUserId": 4,
+      "toUserId": 1,
+      "rating": 5,
+      "comment": "Amazing content! The promotion exceeded our expectations. Great communication throughout.",
+      "date": "2024-01-16"
+    },
+    {
+      "id": 2,
+      "campaignId": 1,
+      "fromUserId": 1,
+      "toUserId": 4,
+      "rating": 5,
+      "comment": "Great brand to work with! Clear guidelines and fast payment.",
+      "date": "2024-01-16"
+    }
+  ],
+  "settings": {
+    "platform": {
+      "name": "AdBazzar",
+      "commission": 15,
+      "minWithdrawal": 50,
+      "paymentMethods": ["bank_transfer", "paypal", "payoneer"],
+      "supportedCurrencies": ["USD", "EUR", "GBP"]
+    },
+    "features": {
+      "autoApprove": false,
+      "influencerVerification": true,
+      "brandVerification": true,
+      "messaging": true,
+      "analytics": true
+    },
+    "limits": {
+      "maxAdImageSize": 5242880,
+      "maxVideos": 5,
+      "maxBioLength": 150
+    }
+  }
+}
+
